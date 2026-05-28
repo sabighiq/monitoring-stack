@@ -1,0 +1,13 @@
+# Docker volumes/data
+data/
+*.log
+
+# VS Code
+.vscode/
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
